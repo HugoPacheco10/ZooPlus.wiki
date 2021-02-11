@@ -7,6 +7,7 @@ To implement this solution, I’ve decided to use:
 * Cucumber/Gherkin to define the Feature Files
 * Maven to manage dependencies
 * jUnit as the Test Runner
+* IntelliJ as IDE
 
 The Test Automation Framework (TAF) follows the structure:
 * Page Objects
