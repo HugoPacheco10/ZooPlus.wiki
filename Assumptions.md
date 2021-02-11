@@ -1,3 +1,3 @@
-* I assumed “Recover Password” is a separate feature from Login
+* I assumed “Recover Password” is a separate feature from Login.
 * I assumed all error messages will be treated as one. Usually it’s the business call to decide if each copy should be validated independently. 
-* Being correctly subscribed means getting a success message as well as having the data correctly saved in the Backend. This last one could be done via API call.
+* I assumed that being correctly subscribed means getting a success message as well as having the data correctly saved in the Backend (DB). In order to verify this last one, an API call could be an approach.
