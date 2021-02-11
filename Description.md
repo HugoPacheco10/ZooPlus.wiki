@@ -10,9 +10,7 @@ To implement this solution, I’ve decided to use:
 * IntelliJ as IDE
 
 
-**## Test Automation Framework (TAF) Structure:**
-
-![](http://prntscr.com/z58lcr)
+**Test Automation Framework (TAF) Structure:**
 
 * Page Objects
 * Resources - Feature files | Properties File
