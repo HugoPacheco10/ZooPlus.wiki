@@ -8,7 +8,9 @@ To implement this solution, I’ve decided to use:
 * Maven to manage dependencies
 * jUnit as the Test Runner
 * IntelliJ as IDE
-Test Automation Framework (TAF) Structure:
+
+
+**## Test Automation Framework (TAF) Structure:**
 
 ![](http://prntscr.com/z58lcr)
 
