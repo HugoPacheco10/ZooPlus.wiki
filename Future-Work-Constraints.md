@@ -1,1 +1,1 @@
-Future Work/Constraints
+* In the Subscribe to Newsletter, the success case must have a cleaning phase (unsubscribe) first in order to be able to use the same email again. This could be done via API call.
