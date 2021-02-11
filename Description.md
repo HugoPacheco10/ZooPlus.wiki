@@ -8,8 +8,10 @@ To implement this solution, I’ve decided to use:
 * Maven to manage dependencies
 * jUnit as the Test Runner
 * IntelliJ as IDE
+Test Automation Framework (TAF) Structure:
 
-The Test Automation Framework (TAF) follows the structure:
+![](http://prntscr.com/z58lcr)
+
 * Page Objects
 * Resources - Feature files | Properties File
 * Results Folder
