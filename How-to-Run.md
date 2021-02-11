@@ -2,7 +2,7 @@
 
 From an IDE (I have used IntelliJ), after getting the project from the Repository, the tester can simply right click on the TestRunner file, and select RUN.
 
-If the tester is queried to Manage/Create a Run Configuration, the tester should the Java Version and also the target Class (runner.TestRunner).
+If the tester is queried to Manage/Create a Run Configuration, he/she should define the Java Version and also the target Class (runner.TestRunner).
 
 With the Run Configurations saved, tester can also simply access the top nav bar **_Run_** -> _**Run Test Runner**_.
 
