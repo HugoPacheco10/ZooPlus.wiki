@@ -1,4 +1,4 @@
-## With IDE
+## IDE
 
 From an IDE (I've used IntelliJ), after getting the project from the Repository, the tester can simply right click on the TestRunner file, and select RUN.
 
@@ -6,7 +6,7 @@ If the tester is queried to Manage/Create a Run Configuration, he/she should def
 
 With the Run Configurations saved, tester can also simply access the top nav bar **_Run_** -> _**Run Test Runner**_.
 
-## Command Line
+## From the Command Line
 
 From the Terminal, the tester can type the following (generic) command:
 
