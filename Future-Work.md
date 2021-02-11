@@ -1,1 +1,1 @@
-* In the Subscribe to Newsletter, the success case first must have a cleaning phase (unsubscribe) in order to be able to use the same email on each execution. This cleaning step could be implemented via API call.
+* In the Subscribe to Newsletter feature, the success case first must have a cleaning phase (unsubscribe) in order to be able to use the same email on each execution. This cleaning step could be implemented via API call.
