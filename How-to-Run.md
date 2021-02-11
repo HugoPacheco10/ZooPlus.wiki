@@ -17,3 +17,5 @@ For this specific ATF, one example could be:
 _mvn test -Dcucumber.options="--tags '@smoke'"_
 
 Check "Available tags" Page to see the available options.
+
+**NOTE:** Maven should be installed, otherwise the command _mvn_ won't be recognised.
