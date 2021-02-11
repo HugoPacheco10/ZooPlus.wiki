@@ -1,6 +1,6 @@
 ## With IDE
 
-From an IDE (I have used IntelliJ), after getting the project from the Repository, the tester can simply right click on the TestRunner file, and select RUN.
+From an IDE (I've used IntelliJ), after getting the project from the Repository, the tester can simply right click on the TestRunner file, and select RUN.
 
 If the tester is queried to Manage/Create a Run Configuration, he/she should define the Java Version and also the target Class (runner.TestRunner).
 
