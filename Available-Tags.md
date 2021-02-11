@@ -7,3 +7,11 @@ Restricting hooks to a subset of scenarios.
 
 For this assessment, I've decided for the following tags:
 
+* regression
+* smoke
+* cart
+* zoopoints
+* login (not automated by request)
+* newsletter (not automated by request)
+
+These can be used individually or in group per execution.
