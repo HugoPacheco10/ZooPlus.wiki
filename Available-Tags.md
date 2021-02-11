@@ -1,9 +1,9 @@
-Cucumber tags are a great way to organise your features and scenarios.
+Cucumber tags are a great way to organise features and scenarios.
 
 They can be used for two purposes:
 
-Running a subset of scenarios
-Restricting hooks to a subset of scenarios.
+* Running a subset of scenarios
+* Restricting hooks to a subset of scenarios.
 
 For this assessment, I've decided for the following tags:
 
@@ -11,7 +11,7 @@ For this assessment, I've decided for the following tags:
 * smoke
 * cart
 * zoopoints
-* login (not automated by request)
-* newsletter (not automated by request)
+* login _(not automated by request)_
+* newsletter _(not automated by request)_
 
 These can be used individually or in group per execution.
