@@ -1,5 +1,3 @@
-## **# Implementation**
-
 To implement this solution, I’ve decided to use:
 
 * Java as Programming Language
