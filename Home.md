@@ -6,6 +6,7 @@
 * Maven to manage dependencies
 * jUnit as the Test Runner
 * IntelliJ as IDE
+* slf4j for logging
 
 
 **Test Automation Framework (TAF) Structure:**
