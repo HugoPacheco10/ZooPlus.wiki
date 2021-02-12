@@ -12,7 +12,7 @@ From the Terminal, the tester can type the following (generic) command:
 
 _mvn test -Dcucumber.options="--tags '@tagExample1 and @tagExample1'"_
 
-For this specific ATF, one example could be:
+For this specific ATF, two examples could be:
 
 _mvn test_
 
