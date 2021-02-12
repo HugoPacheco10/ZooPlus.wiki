@@ -6,6 +6,8 @@ If the tester is queried to Manage/Create a Run Configuration, he/she should def
 
 With the Run Configurations saved, tester can also simply access the top nav bar **_Run_** -> _**Run Test Runner**_.
 
+Note: It may be necessary to include **Selenium Client & WebDriver Language Bindings** (Java) as External Library.
+
 ## From the Command Line
 
 From the Terminal, the tester can type the following (generic) command:
