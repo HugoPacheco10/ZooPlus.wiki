@@ -1,4 +1,4 @@
-To implement this solution, I’ve decided to use:
+**To implement this solution, I’ve decided to use:**
 
 * Java as Programming Language
 * Selenium as Automated Testing framework
