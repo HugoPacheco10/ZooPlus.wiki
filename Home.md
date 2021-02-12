@@ -1,4 +1,4 @@
-## **# Generic Implementation**
+## **# Implementation**
 
 To implement this solution, I’ve decided to use:
 
@@ -17,3 +17,9 @@ To implement this solution, I’ve decided to use:
 * Results Folder
 * Steps Definitions
 * Test Runner
+
+
+## **NOTE**
+
+The following Feature files have the extension ".featureBCK" because they're not implemented (out of the scope for this assessment).
+In order to see them properly in an IDE, the Tester should remove the "BCK" part.
