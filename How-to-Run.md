@@ -14,6 +14,7 @@ _mvn test -Dcucumber.options="--tags '@tagExample1 and @tagExample1'"_
 
 For this specific ATF, one example could be:
 
+_mvn test -
 _mvn test -Dcucumber.options="--tags '@smoke'"_
 
 Check "Available tags" Page to see the available options.
