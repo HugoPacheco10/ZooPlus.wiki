@@ -12,3 +12,8 @@ In order to test the Cart Feature, many other scenarios should be included. Here
 
 ### Framework Related
 * A **log-rotate feature** could be useful for the results folder. **Each run will overwrite the previous results**, if they're not moved manually to other folder.
+
+### Error Messages
+* Each messages copy could be validated independently. Two solutions for it could be:
+- These could be passed individually as a step parameter. (Worst solution, since a change in the copy cost be a larger refactor)
+- Centralise the copies in the already developed data.properties file. (Best Solution)
