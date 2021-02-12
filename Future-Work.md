@@ -2,7 +2,7 @@
 * The success case first **must have a cleaning phase** (unsubscribe) in order to be able to use the same email on each execution. This cleaning step could be implemented via **API call**.
 
 ### Cart Feature
-In order to test the Cart Feature, many other scenarios should be included. Here follows a small subset of them:
+In order to test the Cart Feature, many other scenarios should be included. Here follows a **small subset** of them:
 * Increase the quantity of the item from the cart
 * Remove some items from the cart
 * Remove all items from the cart
