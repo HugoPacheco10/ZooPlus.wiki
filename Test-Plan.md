@@ -1,8 +1,10 @@
 ### Scope
 
+Login and Newsletter features are the scope of this Test Plan.
 
 ### Out of scope
 
+All Features not listed in "Scope"
 
 ### Assumptions
 
